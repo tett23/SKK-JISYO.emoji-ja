@@ -146,7 +146,7 @@ Deno と Node.js のどちらでも実行できます。
 
 ### 準備
 
-ADR の変更を防ぐ [adr-guard](https://github.com/tett23/adr-guard)（v0.13.1）を、adr-guard の README に従って入れます。
+ADR の変更を防ぐ [adr-guard](https://github.com/tett23/adr-guard)（v0.14.0）を、adr-guard の README に従って入れます。
 そのうえで、clone ごとに git の hook を有効にします。
 
 ```sh

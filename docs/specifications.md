@@ -15,7 +15,8 @@
 | [ADR 0004](adr/0004-update-github-actions.md) | `superseded`（`tett23/adr-guard` の版は [ADR 0006](adr/0006-update-adr-guard-to-v0.10.0.md)） | GitHub Actions の actions と Node.js を最新の版にする |
 | [ADR 0005](adr/0005-release-notes.md) | `accepted` | リリースノートを英語で、変更の種類ごとに生成する |
 | [ADR 0006](adr/0006-update-adr-guard-to-v0.10.0.md) | `superseded`（adr-guard の版は [ADR 0007](adr/0007-update-adr-guard-to-v0.13.1.md)） | adr-guard を v0.10.0 に上げる |
-| [ADR 0007](adr/0007-update-adr-guard-to-v0.13.1.md) | `accepted` | adr-guard を v0.13.1 に上げ、ADR のステータスの行を新形式に移す |
+| [ADR 0007](adr/0007-update-adr-guard-to-v0.13.1.md) | `superseded`（adr-guard のバージョン指定は [ADR 0008](adr/0008-update-adr-guard-to-v0.14.0.md)） | adr-guard を v0.13.1 に上げ、ADR のステータスの行を新形式に移す |
+| [ADR 0008](adr/0008-update-adr-guard-to-v0.14.0.md) | `accepted` | adr-guard を v0.14.0 に更新する |
 
 ## 配布物
 
@@ -186,7 +187,7 @@ push（main）、pull request、手動実行で動く。
 |---|---|
 | `deno` | `deno fmt --check`、`deno lint`、`deno check`、`deno task test`、`deno task build --strict`。生成物をアーティファクトにする |
 | `node` | `npm ci`、`npm run compile`、`npm test`、`npm run build -- --strict`。`deno` ジョブの生成物とバイト単位で一致するかを確かめる |
-| `adr` | adr-guard（`tett23/adr-guard@v0.13.1`）でコミット済みの ADR が変わっていないか、ADR のステータスの行の状態遷移が許されたものか、ADR の番号が重複していないか（`check-numbers`）を確かめる（[ADR 0001](adr/0001-introduce-adr-and-specifications.md)、[ADR 0006](adr/0006-update-adr-guard-to-v0.10.0.md)、[ADR 0007](adr/0007-update-adr-guard-to-v0.13.1.md)）。確かめるコミットの範囲が無い手動実行では動かさない |
+| `adr` | adr-guard（`tett23/adr-guard@v0.14.0`）でコミット済みの ADR が変わっていないか、ADR のステータスの行の状態遷移が許されたものか、ADR の番号が重複していないか（`check-numbers`）を確かめる（[ADR 0001](adr/0001-introduce-adr-and-specifications.md)、[ADR 0006](adr/0006-update-adr-guard-to-v0.10.0.md)、[ADR 0007](adr/0007-update-adr-guard-to-v0.13.1.md)、[ADR 0008](adr/0008-update-adr-guard-to-v0.14.0.md)）。確かめるコミットの範囲が無い手動実行では動かさない |
 
 ### actions と Node.js の版
 
@@ -199,7 +200,7 @@ push（main）、pull request、手動実行で動く。
 | `actions/upload-artifact` | `v7` |
 | `actions/download-artifact` | `v8` |
 | `denoland/setup-deno` | `v2`（Deno は `v2.x`） |
-| `tett23/adr-guard` | `v0.13.1`（[ADR 0007](adr/0007-update-adr-guard-to-v0.13.1.md)） |
+| `tett23/adr-guard` | `v0.14.0`（[ADR 0008](adr/0008-update-adr-guard-to-v0.14.0.md)） |
 
 - actions は、Node 24 以降で動く最新のメジャー版を、メジャー版のタグで指定する。版を上げるときは新しい ADR で決める
 - `node` ジョブの Node.js は、最新の LTS（`node-version: 'lts/*'`）を使う
